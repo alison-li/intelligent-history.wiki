@@ -11,4 +11,6 @@ Ideally we would make it so that the actions are only available if the user has 
 * Jira issue fetcher - for retrieving Jira issue information (if available) for each commit in the file history
 
 ### Listeners
-* History tool window listener - if the tool window is closed, then dispose the information provided by the services?
+* History tool window listener:
+  * make the actions available only if the tool window is open
+  * if the tool window is closed, dispose the information provided by the services and disable the actions?
