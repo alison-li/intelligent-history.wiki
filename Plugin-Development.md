@@ -13,4 +13,4 @@ Ideally we would make it so that the actions are only available if the user has 
 ### Listeners
 * History tool window listener:
   * make the actions available only if the tool window is open
-  * if the tool window is closed, dispose the information provided by the services and disable the actions?
+  * if the tool window is closed, dispose the services and disable the actions?
