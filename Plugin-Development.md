@@ -14,3 +14,6 @@ Ideally we would make it so that the actions are only available if the user has 
 * History tool window listener:
   * make the actions available only if the tool window is open
   * if the tool window is closed, dispose the services and disable the actions?
+
+### Settings
+* Jira instance and login information
