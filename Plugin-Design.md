@@ -1,5 +1,3 @@
-For recording development plan and other design decisions.
-
 ## Plugin Structure
 
 ### Actions
