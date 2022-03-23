@@ -1,7 +1,8 @@
 ## Plugin Structure
 
 ### Actions
-These actions should only be enabled if the user has a project open and a file open, even better if we can check in advance if the files have `git` history.
+These actions should only be enabled if the user has a project open and a file open. 
+Ideally we would make it so that the actions are only available if the user has the file history tool window open or shown.
 1) Simplify commits in file history by fading/de-emphasizing less important commits.
 2) Interleave Jira issue information in file history. 
 
